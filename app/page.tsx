@@ -27,7 +27,7 @@ const brands = [
     description:
       "ห้องพักรีสอร์ท โซนพักผ่อน และระบบจองของ Gorilla Resort",
     logo: "/images/brands/gorilla.jpg",
-    cover: "/images/showcase/gorilla-front.jpg",
+    cover: "/images/showcase/gorilla.jpg",
     url:
       process.env.NEXT_PUBLIC_GORILLA_URL ||
       "https://gorilla-resort.vercel.app",
@@ -40,7 +40,7 @@ const brands = [
     description:
       "จองแคมป์ ห้องกระโจม แพ็กเกจบุฟเฟต์ และจัดการรายการ Rhino Camp",
     logo: "/images/brands/rhino.jpg",
-    cover: "/images/showcase/rhino-camp.jpg",
+    cover: "/images/showcase/rhino.png",
     url:
       process.env.NEXT_PUBLIC_RHINO_URL ||
       "https://rhino-camp.vercel.app/booking",
